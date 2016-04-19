@@ -1,1 +1,1 @@
-Использовались видео <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PLczcTSDLfwNRmy4ab1HEA4vsNIyJfQmsS" frameborder="0" allowfullscreen></iframe>
+Использовались видеоуроки "Пишем игру на HTML5" https://www.youtube.com/playlist?list=PLczcTSDLfwNRmy4ab1HEA4vsNIyJfQmsS и плагин JQuery https://codyhouse.co/gem/ink-transition-effect/
